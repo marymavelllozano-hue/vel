@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mary Mavell | Portfolio</title>
+
+<style>
+
+/* ===== GLOBAL ===== */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#6a5cff,#00c6ff);
+color:rgb(227, 145, 145);
+scroll-behavior:smooth;
+background-color: #00c6ff;
+}
+
+/* ===== NAV ===== */
+nav{
+position:sticky;
+top:0;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+padding:15px;
+text-align:center;
+z-index:100;
+}
+
+nav a{
+margin:0 15px;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+/* ===== SECTIONS ===== */
+section{
+display:none;
+padding:80px 20px;
+animation:fade .6s ease;
+}
+
+section.active{
+display:block;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+/* ===== HERO ===== */
+.hero{
+text-align:center;
+}
+
+.profile{
+width:160px;
+height:160px;
+border-radius:50%;
+border:4px solid white;
+margin-bottom:15px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+margin-top:10px;
+opacity:.9;
+}
+
+/* ===== CARDS ===== */
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+border-radius:15px;
+padding:25px;
+margin-top:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* ===== HERO CARDS ===== */
+.hero-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+margin-top:30px;
+}
+
+/* ===== SKILLS ===== */
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+}
+
+.skills span{
+background:white;
+color:#333;
+padding:8px 16px;
+border-radius:20px;
+font-weight:bold;
+font-size:14px;
+}
+
+/* ===== PROJECTS ===== */
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.project img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+/* ===== CONTACT ===== */
+input,textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+border:none;
+border-radius:8px;
+}
+
+button{
+margin-top:12px;
+padding:10px 20px;
+border:none;
+background:#ffd700;
+color:black;
+font-weight:bold;
+border-radius:20px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ffcc00;
+}
+
+/* ===== FOOTER ===== */
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.5);
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a onclick="show('home')">Home</a>
+<a onclick="show('about')">About</a>
+<a onclick="show('skills')">Skills</a>
+<a onclick="show('projects')">Projects</a>
+<a onclick="show('contact')">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="active hero">
+
+<img src="Messenger_creation_0F981188-40B7-420E-84F9-7806BDB65C59.jpeg" class="profile">
+
+<h1>Mary Mavell</h1>
+<p>Aspiring Front-End Developer</p>
+
+<div class="hero-grid">
+
+<div class="card">
+<h3>Hobbies</h3>
+<p>Coding, Gaming, Music, Drawing</p>
+</div>
+
+<div class="card">
+<h3>Fun Facts</h3>
+<p>I enjoy building small web projects and learning new technology.</p>
+</div>
+
+<div class="card">
+<h3>Goals</h3>
+<p>Become a professional front-end developer and build modern websites.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+
+<h2>About Me</h2>
+
+<div class="card">
+<p>
+I'm a student currently learning web development using HTML, CSS, and JavaScript.
+I enjoy designing interactive websites and improving my coding skills through
+projects and practice.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="container">
+
+<h2>Skills</h2>
+
+<div class="card skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Responsive Design</span>
+<span>Git</span>
+<span>UI Design</span>
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card project">
+<img src="via.placeholder.com/300x180">
+<h3>Portfolio Website</h3>
+<p>Responsive portfolio built using HTML, CSS and JavaScript.</p>
+<button onclick="alert('Project Demo')">View</button>
+</div>
+
+<div class="card project">
+<img src="via.placeholder.com/300x180">
+<h3>Quiz Application</h3>
+<p>Interactive quiz app with score tracking and instant feedback.</p>
+<button onclick="alert('Project Demo')">View</button>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+
+<h2>Contact Me</h2>
+
+<div class="card">
+
+<form onsubmit="return sendMsg()">
+
+<input type="text" id="name" placeholder="Name" required>
+<input type="email" id="email" placeholder="Email" required>
+<textarea id="msg" rows="4" placeholder="Message"></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+<p id="response"></p>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Mary Mavell Reboses | Portfolio
+</footer>
+
+<script>
+
+function show(id){
+document.querySelectorAll("section").forEach(s=>{
+s.classList.remove("active")
+})
+document.getElementById(id).classList.add("active")
+window.scrollTo(0,0)
+}
+
+function sendMsg(){
+
+const name=document.getElementById("name").value
+
+document.getElementById("response").innerText=
+"Thank you "+name+"! Your message was sent."
+
+return false
+}
+
+</script>
+
+</body>
+</html>
